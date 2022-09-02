@@ -44,3 +44,9 @@ The migration should work now.  This doesn't actually create the Db.
 To create the Db and table run this.  
 `dotnet et database update`  
 Use SSMS to check, you should have a Db and a table.
+
+After completing the code you can use swagger to test instead of Postman or ThunderClient.
+
+https://localhost:7263/swagger/index.html
+
+![image](https://user-images.githubusercontent.com/5845702/188180236-f68d0a28-b103-4125-83be-82273d4db7e9.png)
