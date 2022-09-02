@@ -44,7 +44,7 @@ If the above gives an error you will just need to install this tool.
 The migration should work now.  This doesn't actually create the Db.  
 
 To create the Db and table run this.  
-`dotnet et database update`  
+`dotnet ef database update`  
 Use SSMS to check, you should have a Db and a table.
 
 After completing the code you can use swagger to test instead of Postman or ThunderClient.
