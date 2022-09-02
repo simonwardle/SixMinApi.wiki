@@ -7,5 +7,9 @@ To start the API run the following
 `dotnet run`  
 
 Add the following packages using these commands.  
-`dotnet add package Microsoft.EntityFrameworkCore`
-`dotnet add package Microsoft.EntityFrameworkCore.Design`
+`dotnet add package Microsoft.EntityFrameworkCore`  
+`dotnet add package Microsoft.EntityFrameworkCore.Design`  
+`dotnet add package Microsoft.EntityFrameworkCore.SqlServer`  
+`dotnet add package AutoMapper.Extensions.Microsoft.DependancyInjection`  
+
+This also makes use of docker
