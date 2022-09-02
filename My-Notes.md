@@ -31,4 +31,13 @@ You can now run SSMS connecting to localhost with the sa account and password.
 Next we need to make use of user secrets.  
 Use this to create the Db UserId and Password.  
 `dotnet user-secrets init`  This just creates user secrets.  
-`dotnet user-secrets set "UserId" "sa"`
+`dotnet user-secrets set "UserId" "sa"`  
+`dotnet user-secrets ser "Password" "pa55w0rd!"`  
+
+
+To create the Db and table based on the Command model run.   
+`dotnet ef migrations add initialmigration`  
+If the above gives an error you will just need to install this tool.  
+`dotnet tool install --global dotnet-ef`  
+The migration should work now.  This doesn't actually create the Db.  
+
