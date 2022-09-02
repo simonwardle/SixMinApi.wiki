@@ -17,9 +17,18 @@ Installed docker from website (note need to restart windows after installation).
 In VS Code also added the Extension for docker.  
 After install, run this to check all is ok.  
 `docker --version`  
-The above should just return the version installed.  
-Next create the docker-compose.yaml file in the root directory of project.  
-In terminal run.  
+The above should just return the version installed. 
+
+
+ 
+Next create the docker-compose.yaml file in the root directory of the project.  
+In the terminal run.  
 `docker-compose up -d`  
 The first time this is run it will download various files.  
 You can now run SSMS connecting to localhost with the sa account and password.  
+
+
+Next we need to make use of user secrets.  
+Use this to create the Db UserId and Password.  
+`dotnet user-secrets init`  This just creates user secrets.  
+`dotnet user-secrets set "UserId" "sa"`
