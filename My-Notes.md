@@ -41,3 +41,6 @@ If the above gives an error you will just need to install this tool.
 `dotnet tool install --global dotnet-ef`  
 The migration should work now.  This doesn't actually create the Db.  
 
+To create the Db and table run this.  
+`dotnet et database update`  
+Use SSMS to check, you should have a Db and a table.
