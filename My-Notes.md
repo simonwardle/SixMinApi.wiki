@@ -6,6 +6,8 @@ The above command creates a basic site that we can test with Postman or equiv.
 To start the API run the following   
 `dotnet run`  
 
+You should be able to run swagger see below.  It will just open the demo weather forecast endpoint.  
+
 Add the following packages using these commands.  
 `dotnet add package Microsoft.EntityFrameworkCore`  
 `dotnet add package Microsoft.EntityFrameworkCore.Design`  
