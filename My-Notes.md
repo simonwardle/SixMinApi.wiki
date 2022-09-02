@@ -15,5 +15,11 @@ Add the following packages using these commands.
 This also makes use of docker.  
 Installed docker from website (note need to restart windows after installation).  
 In VS Code also added the Extension for docker.  
-After install run this to check all is ok.  
-`docker --version`
+After install, run this to check all is ok.  
+`docker --version`  
+The above should just return the version installed.  
+Next create the docker-compose.yaml file in the root directory of project.  
+In terminal run.  
+`docker-compose up -d`  
+The first time this is run it will download various files.  
+You can now run SSMS connecting to localhost with the sa account and password.  
