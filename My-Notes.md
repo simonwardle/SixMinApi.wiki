@@ -12,4 +12,8 @@ Add the following packages using these commands.
 `dotnet add package Microsoft.EntityFrameworkCore.SqlServer`  
 `dotnet add package AutoMapper.Extensions.Microsoft.DependancyInjection`  
 
-This also makes use of docker
+This also makes use of docker.  
+Installed docker from website (note need to restart windows after installation).  
+In VS Code also added the Extension for docker.  
+After install run this to check all is ok.  
+`docker --version`
