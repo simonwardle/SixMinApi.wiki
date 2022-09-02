@@ -51,4 +51,9 @@ After completing the code you can use swagger to test instead of Postman or Thun
 
 https://localhost:7263/swagger/index.html
 
-![image](https://user-images.githubusercontent.com/5845702/188180236-f68d0a28-b103-4125-83be-82273d4db7e9.png)
+![image](https://user-images.githubusercontent.com/5845702/188180236-f68d0a28-b103-4125-83be-82273d4db7e9.png)  
+
+
+If you already have an instance of SQL Server running on your PC then to connect via SSMS do this.  
+![image](https://user-images.githubusercontent.com/5845702/188240879-d4a6ab8d-a1bc-40c4-9991-451274a1518c.png)
+
